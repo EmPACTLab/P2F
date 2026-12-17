@@ -5,6 +5,7 @@
 Haitian Zhang, Junzhe Zhou, Luxi Li, Mohan Liu, Lin Wang  
 EmPACT Lab, Nanyang Technological University
 
+- Paper: https://arxiv.org/abs/2612.25768
 - Project page: https://empactlab.github.io/P2F/
 - Code and data: https://github.com/Hatins/P2F
 
